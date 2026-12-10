@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   lock-stale:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - uses: dessant/lock-threads@v5
         id: lock
